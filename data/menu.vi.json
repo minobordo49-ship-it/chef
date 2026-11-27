@@ -1,0 +1,17 @@
+{
+  "title": "Thực đơn mẫu\nTiệc trưa mừng hoàn thành hành trình (24/11)",
+  "note": "Thực đơn được lên mới mỗi lần, theo nguyên liệu của mùa và mong muốn của khách hàng.",
+  "items": [
+    { "name": "Bánh muffin kẹp negitoro (cá ngừ băm hành)", "image": "" },
+    { "name": "Nấm đông cô dày Nagano nhồi thịt nướng", "image": "" },
+    { "name": "Khoai tây non nướng lò", "image": "" },
+    { "name": "Nấm nameko trộn củ cải bào", "image": "" },
+    { "name": "Xương heo hầm phong cách Nhật–Việt", "image": "" },
+    { "name": "Đậu phụ rong xanh aonori hồ Hamana", "image": "" },
+    { "name": "Đậu phụ chiên cỡ lớn Tochio", "image": "" },
+    { "name": "Tôm nướng muối", "image": "" },
+    { "name": "Hồng và giăm bông sống", "image": "" },
+    { "name": "Chả kiểu Việt Nam từ bì heo và thịt gà", "image": "" },
+    { "name": "Sushi (cá bơn đen, cá cam, lươn, tôm, mực nhồi, cuộn lớn)", "image": "" }
+  ]
+}
