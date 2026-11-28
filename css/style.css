@@ -304,7 +304,7 @@ a { color: inherit; }
 }
 .pop__frame small { font-size: 11px; word-break: break-all; }
 .pop a { display: block; }
-.pop img { height: auto; display: block; }
+.pop img { height: auto; display: block; object-fit: contain; }
 .pop figcaption { text-align: center; font-size: 14px; margin-top: 10px; color: var(--gray); }
 
 /* =========================================
