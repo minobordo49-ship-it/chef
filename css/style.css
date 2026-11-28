@@ -303,6 +303,8 @@ a { color: inherit; }
   color: var(--gray-light); font-size: 14px; text-align: center; padding: 10px; line-height: 1.6;
 }
 .pop__frame small { font-size: 11px; word-break: break-all; }
+.pop a { display: block; }
+.pop img { height: auto; display: block; }
 .pop figcaption { text-align: center; font-size: 14px; margin-top: 10px; color: var(--gray); }
 
 /* =========================================
