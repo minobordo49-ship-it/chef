@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body>
 
@@ -113,6 +113,14 @@
 
         <!-- お客様の声：本人の許可をいただいたコメントが入るまで非表示（hidden）にしています。
              載せるときは、下の文章を差し替えて「hidden」を消してください。 -->
+        <!-- 音声CM（クリックするまで読み込まない） -->
+        <div class="listen reveal">
+          <p class="listen__en">Listen</p>
+          <h3 class="listen__title">音声でご紹介</h3>
+          <p class="listen__name">「出張費一万円の<br class="sp-only">出張シェフが安すぎる理由」<span>約17分</span></p>
+          <audio class="listen__player" controls preload="none" src="assets/audio/commercial-ja.m4a">お使いのブラウザでは音声を再生できません。</audio>
+        </div>
+
         <blockquote class="voice" hidden>
           <p class="voice__text">【要確認】ご本人の許可をいただいたコメントをここに入れます。</p>
           <footer class="voice__name">お客様の声</footer>
